@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Stash for Mac</title>
+    <link>https://github.com/rkskekzzz/stash-releases</link>
+    <description>Stash for macOS updates</description>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: Fy8CKpiELA9xRoZ27jRQyc+13FPmtC8hxzETMPopjhCEqWCSK2ZS461kDWSeN/2USyuZ8C8Jtk+fuBRXIS7OBQ==
+length: 559
+-->
