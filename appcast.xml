@@ -3,10 +3,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>Stash for Mac</title>
+    <sparkle:bundleIdentifier>io.github.rkskekzzz.Stash</sparkle:bundleIdentifier>
     <link>https://github.com/rkskekzzz/stash-releases</link>
     <description>Stash for macOS updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Fy8CKpiELA9xRoZ27jRQyc+13FPmtC8hxzETMPopjhCEqWCSK2ZS461kDWSeN/2USyuZ8C8Jtk+fuBRXIS7OBQ==
-length: 559
+edSignature: zyzrZIaPCjj1BdkeTXcnDGVBhVBA0pMM44GfZw2F98XpJCEX7XvUfHVwHiz80Cb+4QYjhkFxxu6UUzc4EfPFDA==
+length: 642
 -->
