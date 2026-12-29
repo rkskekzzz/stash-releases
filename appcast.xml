@@ -9,6 +9,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/rkskekzzz/stash-releases</link>
         <description>Stash for macOS updates</description>
         <item>
+            <title>1.0.6</title>
+            <pubDate>Tue, 29 Dec 2026 23:50:52 +0900</pubDate>
+            <link>https://github.com/rkskekzzz/stash-releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/rkskekzzz/stash-releases/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul><li>기본 단축키 ⇧⌘V를 먼저 등록합니다. 충돌하면 임시 단축키와 이유를 표시하고, 다시 시도할 수 있습니다.</li><li>시작 화면과 Settings → Permissions에서 클립보드 기록에 필요한 권한과 선택 사항인 바로 붙여넣기 권한을 한국어와 영어로 안내합니다.</li><li>macOS 27.3 이상에서 ‘선택한 앱’과 ‘모든 앱’의 차이, 시스템 설정에서 누를 버튼, 빨간 확인 버튼의 의미를 보여줍니다.</li><li>붙여넣을 앱의 권한을 확인하고, 허용되지 않은 앱에서는 복사 후 직접 ⌘V로 붙여넣도록 안내합니다.</li></ul>]]></description>
+            <enclosure url="https://github.com/rkskekzzz/stash-releases/releases/download/v1.0.6/Stash-1.0.6-Universal-Notarized.dmg" length="5733533" type="application/octet-stream" sparkle:edSignature="mO/C8BaAiuHiwpu7u1Mr950r1AvcqameTYkuyYRWXhTl6EUngiMrfdrNZSJIoAm7P6zxtvCceQa954fBpmiPCw=="/>
+        </item>
+        <item>
             <title>1.0.5</title>
             <pubDate>Tue, 29 Dec 2026 22:58:10 +0900</pubDate>
             <link>https://github.com/rkskekzzz/stash-releases</link>
@@ -22,6 +33,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: rbuV72RBaw49R4UIY78zc8IJMnKIvqNDdA+oP3SGrN3hWej2unb9o3Db5AW4Cq8KYuPVhwv0b/s7Kul0geTcBg==
-length: 2001
+edSignature: OnAWmRX7s2CNaQiIAn4r4VWI8KwOuO79NTR8EDCrz/gXQj+9jb40ZSt75cBCIaBaMSCJVAM/sAu7ITawp9GRBw==
+length: 3536
 -->
